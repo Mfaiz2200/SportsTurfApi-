@@ -1,0 +1,92 @@
+﻿<Window x:Class="SportsTurf.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SportsTurf.Views"
+        mc:Ignorable="d"
+        ResizeMode="CanResizeWithGrip"
+        WindowStartupLocation="CenterScreen"
+        MinWidth="1600" MinHeight="900"
+        Background="Transparent"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Title="SportsTurf"
+        Height="900" Width="1600">
+    
+    <Window.Resources>
+        <!-- Navbar Button Style-->
+        <Style x:Key="NavButtonStyle" TargetType="Button">
+            <Setter Property="Foreground" Value="WhiteSmoke"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="10,0"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <!-- Window Control Button Style-->
+        <Style x:Key="WindowControlButton" TargetType="Button">
+            <Setter Property="Foreground" Value="WhiteSmoke"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="Margin" Value="2,0,5,0"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Width" Value="35"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+    </Window.Resources>
+
+    <Border CornerRadius="12" Background="Black" BorderBrush="#FF0A0A0A" BorderThickness="0.5">
+        <DockPanel>
+         
+            <!-- Navbar -->
+            <Border DockPanel.Dock="Top" Background="#2b2b2b" Padding="10,5,5,5" CornerRadius="12,12,0,0"
+                    MouseLeftButtonDown="Navbar_MouseLeftButtonDown">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Title-->
+                    <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}" 
+                               Foreground="WhiteSmoke" 
+                               FontSize="16" 
+                               FontWeight="Bold"
+                               VerticalAlignment="Center" 
+                               Margin="10,0,0,0"
+                               Grid.Column="0"/>
+
+                    <!-- Navigation Buttons -->
+                    <StackPanel Orientation="Horizontal" Grid.Column="1" HorizontalAlignment="Left" Margin="20,0,0,0">
+                        <Button Content="Home" Name="HomeButton" Click="HomeButton_Click" Style="{StaticResource NavButtonStyle}"/>
+                        <Button Content="Teams" Name="TeamsButton" Click="TeamsButton_Click" Style="{StaticResource NavButtonStyle}"/>
+                        <Button Content="Profile" Name="ProfileButton" Click="ProfileButton_Click" Style="{StaticResource NavButtonStyle}"/>
+                    </StackPanel>
+
+                    <!-- Window Control Buttons -->
+                    <StackPanel Orientation="Horizontal" Grid.Column="2" HorizontalAlignment="Right">
+                        <Button Content="—" Name="MinimizeButton" Click="MinimizeButton_Click" Style="{StaticResource WindowControlButton}"/>
+                        <Button Content="⬜" Name="MaximizeButton" Click="MaximizeButton_Click" Style="{StaticResource WindowControlButton}"/>
+                        <Button Content="X" Name="CloseButton" Click="CloseButton_Click" Style="{StaticResource WindowControlButton}"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Page Content -->
+            <Border Margin="0,0,0,10">
+                <Frame x:Name="MainContent" NavigationUIVisibility="Hidden"/>
+            </Border>
+        </DockPanel>
+    </Border>
+
+</Window>
+    

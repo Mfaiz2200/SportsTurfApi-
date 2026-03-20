@@ -1,0 +1,544 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\espnapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:espnapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\startwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\startwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\teamspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\teamspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\apifootballservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:apifootballservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\sportsturfdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:sportsturfdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\teamspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\teamspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\startwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\startwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MFaiz\\AppData\\Local\\Temp\\.vsdbgsrc\\0a84cc53936b314ba955b54f50bf4796d8234943f3fd7b93873381b45d404026\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\migrations\\20250507185031_createinitialtables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:migrations\\20250507185031_createinitialtables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\models\\usersteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:models\\usersteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\models\\fixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:models\\fixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\models\\league.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:models\\league.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\sportsturf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:sportsturf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MFaiz\\Desktop\\SportsTurf\\obj\\Debug\\net8.0-windows\\Views\\TeamsPage.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0-windows\\Views\\TeamsPage.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\models\\sport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:models\\sport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MFaiz\\AppData\\Local\\Temp\\gkcfwscd..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MFaiz\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|c:\\users\\mfaiz\\desktop\\sportsturf\\migrations\\sportsturfdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{713BD333-910C-4E6B-AD4B-7B4693B0A46D}|SportsTurf.csproj|solutionrelative:migrations\\sportsturfdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MFaiz\\Desktop\\SportsTurf\\obj\\Debug\\net8.0-windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0-windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\UserSession.cs",
+              "RelativeDocumentMoniker": "UserSession.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\UserSession.cs",
+              "RelativeToolTip": "UserSession.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T02:32:53.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T20:44:58.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SportsTurfDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\SportsTurfDbContext.cs",
+              "RelativeDocumentMoniker": "SportsTurfDbContext.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\SportsTurfDbContext.cs",
+              "RelativeToolTip": "SportsTurfDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:40:19.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\PasswordHasher.cs",
+              "RelativeToolTip": "PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T20:16:41.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EspnApiService.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\EspnApiService.cs",
+              "RelativeDocumentMoniker": "EspnApiService.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\EspnApiService.cs",
+              "RelativeToolTip": "EspnApiService.cs",
+              "ViewState": "AgIAABoAAACA9egnAWUFwJQAAACeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T02:53:22.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiFootballService.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\ApiFootballService.cs",
+              "RelativeDocumentMoniker": "ApiFootballService.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\ApiFootballService.cs",
+              "RelativeToolTip": "ApiFootballService.cs",
+              "ViewState": "AgIAAFAAAACA/OifEXsawJ4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T02:39:31.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T15:59:20.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeamsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\TeamsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\TeamsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\TeamsPage.xaml.cs",
+              "RelativeToolTip": "Views\\TeamsPage.xaml.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T21:21:42.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\StartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\StartWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\StartWindow.xaml.cs",
+              "RelativeToolTip": "Views\\StartWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T15:49:13.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-08T20:43:00.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "Views\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\ProfilePage.xaml",
+              "RelativeToolTip": "Views\\ProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-08T21:14:33.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TeamsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\TeamsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\TeamsPage.xaml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\TeamsPage.xaml",
+              "RelativeToolTip": "Views\\TeamsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-08T21:14:19.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\StartWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\StartWindow.xaml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\StartWindow.xaml",
+              "RelativeToolTip": "Views\\StartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-07T15:49:18.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:35:45.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250507185031_CreateInitialTables.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Migrations\\20250507185031_CreateInitialTables.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250507185031_CreateInitialTables.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Migrations\\20250507185031_CreateInitialTables.cs",
+              "RelativeToolTip": "Migrations\\20250507185031_CreateInitialTables.cs",
+              "ViewState": "AgIAADcAAABgC1ysgLkqwGoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T18:50:31.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsersTeam.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\UsersTeam.cs",
+              "RelativeDocumentMoniker": "Models\\UsersTeam.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\UsersTeam.cs",
+              "RelativeToolTip": "Models\\UsersTeam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:39:01.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "Views\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAEoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T21:27:13.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\AppData\\Local\\Temp\\.vsdbgsrc\\0a84cc53936b314ba955b54f50bf4796d8234943f3fd7b93873381b45d404026\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\0a84cc53936b314ba955b54f50bf4796d8234943f3fd7b93873381b45d404026\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\AppData\\Local\\Temp\\.vsdbgsrc\\0a84cc53936b314ba955b54f50bf4796d8234943f3fd7b93873381b45d404026\\XamlReader.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\0a84cc53936b314ba955b54f50bf4796d8234943f3fd7b93873381b45d404026\\XamlReader.cs [Read Only]",
+              "ViewState": "AgIAAKwBAAAAAAAAAAAvwL8BAABIAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T03:03:39.526Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Views\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\HomePage.xaml",
+              "RelativeToolTip": "Views\\HomePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-08T21:13:57.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\HomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Views\\HomePage.xaml.cs",
+              "RelativeToolTip": "Views\\HomePage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAZjxTvUEYwCgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T21:20:41.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAALIUAAAAAAAAAAAAAMgUAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-05-22T01:08:08.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Fixture.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\Fixture.cs",
+              "RelativeDocumentMoniker": "Models\\Fixture.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\Fixture.cs",
+              "RelativeToolTip": "Models\\Fixture.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T02:34:46.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "League.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\League.cs",
+              "RelativeDocumentMoniker": "Models\\League.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\League.cs",
+              "RelativeToolTip": "Models\\League.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:37:30.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SportsTurf.csproj",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\SportsTurf.csproj",
+              "RelativeDocumentMoniker": "SportsTurf.csproj",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\SportsTurf.csproj",
+              "RelativeToolTip": "SportsTurf.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-07T16:05:55.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TeamsPage.g.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\obj\\Debug\\net8.0-windows\\Views\\TeamsPage.g.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0-windows\\Views\\TeamsPage.g.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\obj\\Debug\\net8.0-windows\\Views\\TeamsPage.g.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0-windows\\Views\\TeamsPage.g.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAArwGUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T19:12:21.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:04:45.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-07T15:57:08.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "Models\\Team.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\Team.cs",
+              "RelativeToolTip": "Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:37:43.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Sport.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\Sport.cs",
+              "RelativeDocumentMoniker": "Models\\Sport.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Models\\Sport.cs",
+              "RelativeToolTip": "Models\\Sport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:37:16.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "gkcfwscd..sql",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\AppData\\Local\\Temp\\gkcfwscd..sql",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\gkcfwscd..sql",
+              "ToolTip": "C:\\Users\\MFaiz\\AppData\\Local\\Temp\\gkcfwscd..sql",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\gkcfwscd..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-05-09T03:42:54.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SportsTurfDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Migrations\\SportsTurfDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\SportsTurfDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\Migrations\\SportsTurfDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\SportsTurfDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T18:50:37.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAwAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T19:16:18.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\obj\\Debug\\net8.0-windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0-windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\MFaiz\\Desktop\\SportsTurf\\obj\\Debug\\net8.0-windows\\App.g.i.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0-windows\\App.g.i.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:00:40.785Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
